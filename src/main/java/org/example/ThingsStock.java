@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ThingsStock {
-    private ArrayList<String> stock;
+    private final ArrayList<String> stock;
 
     public ThingsStock(String... strings ){
-        this.stock = new ArrayList<String>(List.of(strings));
+        this.stock = new ArrayList<>(List.of(strings));
     }
 
     public String getStockThingByIndex(int i) {
